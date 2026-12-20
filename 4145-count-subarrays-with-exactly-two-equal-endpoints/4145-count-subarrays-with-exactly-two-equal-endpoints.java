@@ -3,8 +3,7 @@ class Solution {
         int ans = 0;
         HashSet<Integer> set = new HashSet<>();
         for (int num : nums) {
-            if (set.contains(num)) ans++;
-            else set.add(num);
+            if (!set.add(num)) ans++;
         }     
         return ans;
     }
